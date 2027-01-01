@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f6f7f1">
+<title>Manarap Baru untuk pengembang</title>
+<meta name="claude:search" content="Proposal lahan perumahan Manarap Baru untuk pengembang dalam denah 3D interaktif. Blok C bisa diganti antara kavling komersial 10 x 15 m dan subsidi 8 x 15 m, kavling bisa dipilih, dan form singkat membuka pesan WhatsApp untuk meminta harga khusus. Tampilannya peta 3D desa dengan kavling berwarna per blok.">
+<meta name="description" content="Denah 3D lahan perumahan 16.073 m² di Manarap Baru, Kertak Hanyar. Blok C bisa komersial 10 × 15 m atau subsidi 8 × 15 m. Ada harga khusus untuk pengembang.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -2 48 48'%3E%3Cpath d='M1 27 16 4l7 11-5 7-2-4-7 12z' fill='%23265f48'/%3E%3Cpath d='M12 31 30 3l16 25-16-10z' fill='%23163e33'/%3E%3Cpath d='m16 33 14-11 16 9-8 4-10-6-8 6z' fill='%2375a662'/%3E%3Cpath d='m22 37 6-4 7 4-6 4z' fill='%23a8be63'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Manarap Baru untuk pengembang">
+<meta property="og:title" content="Lahan perumahan 16.073 m² di Manarap Baru">
+<meta property="og:description" content="Proposal untuk pengembang dengan denah 3D. Blok C bisa komersial 10 × 15 m atau subsidi 8 × 15 m. Ada harga khusus.">
+<meta property="og:url" content="https://irullborneo.github.io/kavling-manarap/pengembang/">
+<meta property="og:image" content="https://irullborneo.github.io/kavling-manarap/pengembang/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Denah 3D lahan Manarap Baru, Blok A sampai D">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pengembang.css">
+</head>
+<body>
+<header>
+<button class="brand" data-action="home" aria-label="Beranda Manarap">
+<svg viewBox="0 0 48 44" width="45" height="42" fill="none" aria-hidden="true">
+<path d="M1 27 16 4l7 11-5 7-2-4-7 12z" fill="#265f48"/>
+<path d="M12 31 30 3l16 25-16-10z" fill="#163e33"/>
+<path d="m16 33 14-11 16 9-8 4-10-6-8 6z" fill="#75a662"/>
+<path d="m22 37 6-4 7 4-6 4z" fill="#a8be63"/>
+</svg>Manarap</button>
+<nav aria-label="Navigasi utama">
+<button data-action="home" class="active"><i data-icon="Box"></i>Denah 3D</button>
+<button data-action="list"><i data-icon="LayoutGrid"></i>Daftar Kavling</button>
+<button data-action="location"><i data-icon="MapPin"></i>Lokasi</button>
+<button data-action="partner" aria-haspopup="dialog"><i data-icon="Handshake"></i>Proposal</button>
+</nav>
+<div class="head-actions">
+<button data-action="favorites" class="round" title="Kavling pilihan" aria-label="Kavling pilihan"><i data-icon="Heart"></i><span id="count" hidden></span></button>
+<button class="cta" data-action="contact" aria-haspopup="dialog"><i data-icon="MessageCircle"></i><span>Minta Penawaran</span></button>
+</div>
+</header>
+<main>
+
+<div id="frame"></div>
+<div id="stage">
+<div id="viewport"></div>
+<div id="labels"></div>
+<div id="tooltip"></div>
+</div>
+<section id="panel" aria-label="Informasi kavling"></section>
+<button id="compass" data-action="north" title="Arahkan ke utara" aria-label="Arahkan ke utara">
+<svg viewBox="0 0 64 64" width="64" height="64">
+<circle cx="32" cy="32" r="30" fill="#ffffffb8" stroke="#d9dfd4"/>
+<g id="needle">
+<text x="32" y="14" fill="#204736" font-size="10" font-weight="800" text-anchor="middle">U</text>
+<path d="M32 18 24 45 32 39 40 45Z" fill="#184635"/><path d="M32 18 32 39 40 45Z" fill="#81a587"/>
+</g></svg></button>
+<div id="tools">
+<div class="toolset motion-control"><button data-action="motion" title="Jeda lalu lintas" aria-label="Jeda lalu lintas"><i data-icon="Pause"></i></button></div>
+<div class="toolset"><button data-action="plus" title="Perbesar" aria-label="Perbesar"><i data-icon="Plus"></i></button>
+<button data-action="minus" title="Perkecil" aria-label="Perkecil"><i data-icon="Minus"></i></button></div>
+<div class="toolset"><button data-action="reset" title="Atur ulang tampilan" aria-label="Atur ulang tampilan"><i data-icon="RotateCcw"></i></button>
+<button data-action="expand" title="Layar penuh" aria-label="Layar penuh"><i data-icon="Maximize"></i></button></div>
+</div>
+<button id="guide" data-action="help"><i data-icon="CircleHelp"></i> Panduan denah</button>
+<div id="hints"><span><i data-icon="MousePointer2"></i>Klik kavling</span><span><i data-icon="Rotate3d"></i>Tarik untuk memutar</span><span><i data-icon="Mouse"></i>Gulir untuk zoom</span></div>
+</main>
+<dialog id="modal"></dialog>
+<div id="toast" role="status"></div>
+<script src="pengembang.js"></script>
+<script src="denah3d.js"></script>
+</body></html>
