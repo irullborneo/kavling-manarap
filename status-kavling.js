@@ -1,12 +1,12 @@
 // STATUS KAVLING
 // Cukup ubah file ini, lalu commit. index.html tidak perlu disentuh.
-// Kavling yang tidak ditulis di sini tampil tanpa label status.
+// Kavling yang diarsir di denah tidak dijual dan tidak perlu ditulis di sini.
 
 window.STATUS_KAVLING = {
   // Contoh: dipesan: ["A3", "C12"],
   dipesan: [],
   terjual: [],
 
-  // Isi "tersedia" kalau semua kavling lain sudah pasti masih bisa dibeli.
-  lainnya: "",
+  // Status semua kavling lain yang dijual. Kosongkan ("") untuk menyembunyikan labelnya.
+  lainnya: "tersedia",
 };
